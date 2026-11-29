@@ -27,4 +27,7 @@ coverage
 
 # Environment files
 .env.*.local
+
+# Local environment files hold secrets
+.env*.local
 config.bat
